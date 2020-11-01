@@ -7,7 +7,7 @@
 
 ***
 ### [GESTIÓN DE PROYECTOS SOFTWARE](https://drive.google.com/drive/folders/1m8cfEluWYb6DAaPHu0195JaPkEQmwYB0?usp=sharing)
-
+* [Historias de Usuario](https://docs.google.com/document/d/1Mbjf_Yti16uPR01vMzn1Xgi___RNNnFmE3-c8okNbi0/edit?usp=sharing)
 ***
 ### [PROCESOS DE INGENIERÍA DEL SOFTWARE](https://drive.google.com/drive/folders/1cy20mIe2QsTHLbScwf8jgxPMlfNWyfo0?usp=sharing)
 
