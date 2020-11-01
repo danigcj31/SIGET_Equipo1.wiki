@@ -1,4 +1,4 @@
-##  [CARPETA DRIVE](https://drive.google.com/drive/folders/15YObjE2fpdWoxSI2rTV2GOKItc1lafBY?usp=sharing)
+##  [CARPETA EN DRIVE](https://drive.google.com/drive/folders/15YObjE2fpdWoxSI2rTV2GOKItc1lafBY?usp=sharing)
 
 ***
 ### [CALIDAD DE SISTEMAS SOFTWARE](https://drive.google.com/drive/folders/1By81e8i1x_11MCWZUiieVltik4TVcPzZ?usp=sharing)
