@@ -3,7 +3,7 @@
 ***
 ### [CALIDAD DE SISTEMAS SOFTWARE](https://drive.google.com/drive/folders/1By81e8i1x_11MCWZUiieVltik4TVcPzZ?usp=sharing)
 * [Practica 2 SonarCloud - Sprint 1](https://docs.google.com/document/d/1UAq6rEhi_HG_a6KEEF8ZBnCJaCwp-DSyRw6qHOU9KFc/edit?usp=sharing)
-* [Practica 2 SonarCloud - Sprint 2](https://docs.google.com/document/d/1UAq6rEhi_HG_a6KEEF8ZBnCJaCwp-DSyRw6qHOU9KFc/edit?usp=sharing)
+* [Practica 2 SonarCloud - Sprint 2](https://docs.google.com/document/d/1Du4GwUnblOyFpuTITFBZvkuvuefbm_gt1qVXGZQjd3Y/edit?usp=sharing)
 * [Practica 3](https://docs.google.com/document/d/1HBtoPfXB4q5OOEHgvsrCQ3Qgdtw7RAAlcZziWs5Ud7s/edit?usp=sharing)
 
 ***
